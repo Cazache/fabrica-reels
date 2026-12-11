@@ -13,10 +13,11 @@
   </header>
 
   <h1>Privacy Policy</h1>
-  <p class="muted">Last updated: December 10, 2026</p>
+  <p class="muted">Last updated: December 11, 2026</p>
 
-  <p>This Privacy Policy explains how <strong>Fabrica Reels</strong> (the "application"), the internal publishing tool of the YouTube channel
-    <a href="https://www.youtube.com/@sleeparalisis">@sleeparalisis</a>, accesses, uses, stores and deletes information.</p>
+  <p>This Privacy Policy explains how <strong>Fabrica Reels</strong> (the "application"), the internal publishing tool of the horror channel Sleeparalisis
+    (<a href="https://www.youtube.com/@sleeparalisis">YouTube @sleeparalisis</a>, <a href="https://www.tiktok.com/@sleeparalisis_">TikTok @sleeparalisis_</a>
+    and Instagram @sleeparalisis_), accesses, uses, stores and deletes information.</p>
 
   <h2>1. Use of YouTube API Services</h2>
   <p>The application uses <strong>YouTube API Services</strong> (the YouTube Data API v3 and the YouTube Analytics API).
@@ -24,9 +25,16 @@
     Google's handling of data is governed by the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>
     (<a href="http://www.google.com/policies/privacy">http://www.google.com/policies/privacy</a>).</p>
 
+  <h2>1b. Use of TikTok APIs</h2>
+  <p>The application uses TikTok's <strong>Login Kit</strong> (for desktop) and the <strong>Content Posting API</strong> (Direct Post) with the scopes
+    <code>user.info.basic</code>, <code>video.upload</code> and <code>video.publish</code>, only to publish videos to TikTok accounts owned by the operator.
+    Use of TikTok is subject to the <a href="https://www.tiktok.com/legal/page/global/terms-of-service/en">TikTok Terms of Service</a>; TikTok's handling of data is governed by the <a href="https://www.tiktok.com/legal/page/global/privacy-policy/en">TikTok Privacy Policy</a>.
+    The application also uses the Instagram Graph API (Meta) to publish to and read the statistics of the operator's own Instagram professional account.</p>
+
   <h2>2. Who uses the application</h2>
-  <p>The application is used only by the operator of the @sleeparalisis channel, on the operator's own computer, to manage that channel.
-    It is not offered to the public and does not access data of any other YouTube user or channel.</p>
+  <p>The application is used only by the operator of the @sleeparalisis channel, on the operator's own computer, to manage the channel's own accounts
+    (YouTube, TikTok and Instagram; the operator may connect more than one TikTok account that they own).
+    It is not offered to the public and does not access data of any other user, channel or account.</p>
 
   <h2>3. Information accessed and how it is used</h2>
   <table>
@@ -34,15 +42,20 @@
     <tr><td>OAuth access and refresh tokens</td><td>Google OAuth (granted by the channel owner)</td><td>To call the YouTube APIs on behalf of the channel owner.</td></tr>
     <tr><td>Video metadata of the channel's own videos (ID, title, privacy status, publication date)</td><td>YouTube Data API</td><td>To confirm uploads and keep a record of what was published.</td></tr>
     <tr><td>Aggregated statistics of the channel's own videos (views, watch time, average view duration, audience retention, likes, comments, shares, subscribers gained)</td><td>YouTube Data API and YouTube Analytics API</td><td>To evaluate which videos perform better and improve future videos.</td></tr>
+    <tr><td>TikTok OAuth access and refresh tokens and the account's open_id</td><td>TikTok Login Kit (granted by the account owner)</td><td>To call the TikTok Content Posting API on behalf of the account owner and to tell the operator's accounts apart.</td></tr>
+    <tr><td>TikTok avatar and display name (<code>user.info.basic</code>); username, nickname, available privacy options, interaction settings and maximum video length (creator info)</td><td>TikTok API</td><td>To show which account a video will be posted to and to offer only the options that account allows. Not used for any other purpose.</td></tr>
+    <tr><td>Publishing status of the videos the application uploads (publish ID, status)</td><td>TikTok Content Posting API</td><td>To tell the operator when a post has been completed or has failed.</td></tr>
+    <tr><td>Instagram access token (kept only in a local configuration file), account ID and username, media IDs and insights of the account's own posts</td><td>Instagram Graph API (Meta)</td><td>To publish Reels to the operator's own account and evaluate how they perform.</td></tr>
   </table>
-  <p>The application uploads videos created by the operator (title, description, tags, privacy status and scheduled time) to the operator's own channel.
-    It does <strong>not</strong> access personal data of viewers or of other users. YouTube Analytics data is aggregated and does not identify individual viewers.</p>
+  <p>The application uploads videos created by the operator (title, description, tags, privacy status and scheduled time) to the operator's own channel and accounts.
+    It does <strong>not</strong> read the list of videos of a TikTok account and does <strong>not</strong> access personal data of viewers, followers or other users. YouTube Analytics data is aggregated and does not identify individual viewers.</p>
 
   <h2>4. Storage</h2>
   <p>All information is stored <strong>only on the operator's own computer</strong>: OAuth tokens in a local, private file excluded from any sharing,
     and statistics in local project files. No server, database or third-party service receives this information.
     Statistics obtained from the YouTube API are refreshed periodically and are deleted or refreshed within 30 days, as required by the
-    YouTube API Services Developer Policies.</p>
+    YouTube API Services Developer Policies. TikTok data is kept only while the account stays connected to the application and is
+    deleted when the account is disconnected (the "Log out" button removes its tokens and profile data immediately).</p>
 
   <h2>5. Sharing</h2>
   <p>The information is <strong>not sold, shared, transferred or disclosed</strong> to any third party. It is used only for the purposes described above.</p>
@@ -56,6 +69,9 @@
     <li><strong>Revoke access</strong> at any time from the Google security settings page:
       <a href="https://security.google.com/settings/security/permissions">https://security.google.com/settings/security/permissions</a>.
       Once revoked, the application can no longer access the channel.</li>
+    <li><strong>Revoke TikTok access</strong> at any time in the TikTok app: <em>Settings and privacy → Security → Apps and services permissions</em>,
+      or by using "Log out" in the application. Once revoked, the application can no longer post to that account.</li>
+    <li><strong>Revoke Instagram access</strong> from Meta's <em>Business integrations</em> settings or by deleting the access token.</li>
     <li><strong>Delete stored data:</strong> deleting the local token file and statistics files removes all stored information immediately.
       You can also request deletion by email (address below); stored data is deleted within 7 days of the request.</li>
   </ul>
@@ -68,7 +84,8 @@
 
   <footer>
     Fabrica Reels · <a href="./">Home</a> · <a href="terms.html">Terms of Service</a><br>
-    YouTube is a trademark of Google LLC. This tool is not endorsed by or affiliated with YouTube or Google.
+    YouTube is a trademark of Google LLC. TikTok is a trademark of ByteDance Ltd. Instagram is a trademark of Meta Platforms, Inc.
+    This tool is not endorsed by or affiliated with YouTube, Google, TikTok or Meta.
   </footer>
 </body>
 </html>

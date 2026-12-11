@@ -28,16 +28,27 @@
     </div>
   </div>
 
+  <div class="card">
+    <div>
+      <strong>Publishes to TikTok.</strong>
+      Fabrica Reels uses TikTok's Login Kit (desktop) and Content Posting API (Direct Post) so the operator can sign in with their own TikTok
+      accounts and post the finished videos to them, choosing the account, title, privacy, interactions and disclosures before each post.
+      Scopes: <code>user.info.basic</code>, <code>video.upload</code>, <code>video.publish</code>. See the <a href="https://www.tiktok.com/legal/page/global/terms-of-service/en">TikTok Terms of Service</a>, our <a href="privacy.html">Privacy Policy</a>
+      and the <a href="https://www.tiktok.com/legal/page/global/privacy-policy/en">TikTok Privacy Policy</a>.
+    </div>
+  </div>
+
   <h2>What it does</h2>
   <ul>
     <li><strong>Produces</strong> each Short locally: script, voice-over, 3D animation and editing, with human approval at every key step.</li>
     <li><strong>Publishes</strong> the approved video to the operator's own YouTube channel through the YouTube Data API (<code>videos.insert</code>), with title, description, tags, privacy status, optional scheduled publication and the "altered or synthetic content" disclosure.</li>
+    <li><strong>Publishes</strong> the approved video to the operator's own TikTok account(s) through TikTok's Content Posting API, and to the operator's own Instagram account as a Reel through the Instagram Graph API, with the AI-generated content label.</li>
     <li><strong>Measures</strong> how the channel's own videos perform (views, watch time, audience retention, likes, comments, shares) through the YouTube Data API and the YouTube Analytics API, to improve future videos.</li>
   </ul>
 
   <h2>Who can use it</h2>
   <p>Fabrica Reels is not a public service. It runs on the operator's own computer and is authorised only by the owner of the
-    <a href="https://www.youtube.com/@sleeparalisis">@sleeparalisis</a> channel. It does not access, collect or process data of any other YouTube user or channel.</p>
+    <a href="https://www.youtube.com/@sleeparalisis">@sleeparalisis</a> channel and of its TikTok and Instagram accounts. It does not access, collect or process data of any other user, channel or account.</p>
 
   <h2>Access and revocation</h2>
   <p>Access is granted through Google's standard OAuth consent screen with the minimum permissions needed
@@ -47,7 +58,8 @@
   <footer>
     Fabrica Reels · Contact: <a href="mailto:cazachecontact@gmail.com">cazachecontact@gmail.com</a> ·
     <a href="privacy.html">Privacy Policy</a> · <a href="terms.html">Terms of Service</a><br>
-    YouTube is a trademark of Google LLC. This tool is not endorsed by or affiliated with YouTube or Google.
+    YouTube is a trademark of Google LLC. TikTok is a trademark of ByteDance Ltd. Instagram is a trademark of Meta Platforms, Inc.
+    This tool is not endorsed by or affiliated with YouTube, Google, TikTok or Meta.
   </footer>
 </body>
 </html>
